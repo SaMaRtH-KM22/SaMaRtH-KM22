@@ -4,7 +4,7 @@
 <h1 align="center">Hey there, I'm Samarth! 👋</h1>
 <h3 align="center">Developer • Tech Enthusiast • Lifelong Learner</h3>
 
-<img align="right" width="280" src="./assets/tech-coffee.gif" alt="Minecraft-style developer brewing coffee" />
+<img align="right" width="280" src="tech-coffee.gif.gif" alt="Minecraft-style developer brewing coffee" />
 
 ### 👨‍💻 About Me
 
