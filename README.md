@@ -1,42 +1,41 @@
-<h2>Hi there, I'm <img src="./assets/minecraft-steve.gif" width="38" height="50" alt="Minecraft Steve waving" /></h2>
 
-<img align="right" src="./assets/boy-developer.gif" width="280" alt="Animated pixel boy developer typing at a laptop" />
 
-<pre><b>  ____    _  _____ _   ___     ___ _  __   __  __
- / ___|  / \|_   _| | | \ \   / / | |/ /  |  \/  |
- \___ \ / _ \ | | | |_| |\ \ / /| | ' /   | |\/| |
-  ___) / ___ \| | |  _  | \ V / | | . \   | |  | |
- |____/_/   \_\_| |_| |_|  \_/  |_|_|\_\  |_|  |_|</b></pre>
+\<h2>Hi there, I'm \<img src="./assets/minecraft-steve.gif" width="38" height="50" alt="Minecraft Steve waving" /> Samarth Kumar M!\</h2>
 
-<p><em>
-  App &amp; Web Developer
-  <img src="https://raw.githubusercontent.com/ddroid/ddroid/main/Assets/9.gif" width="30" alt="Pixel turtle" />
-  <br />
-  GDG Organizer Lead
-  <br />
-  Exploring AI-powered support with <a href="https://github.com/Sathvik18M/RESCUELOOP-AI">RescueLoop AI</a>
-  <img src="https://raw.githubusercontent.com/ddroid/ddroid/main/Assets/8.gif" width="30" alt="Pixel cat" />
-  <br />
-  Contributor to <a href="https://github.com/Sathvik18M/F1_prediction-python">F1 Race Winner Prediction System</a>
-  <img src="./assets/f1-car.gif" width="60" height="30" alt="Animated Formula 1 racing car" />
-</em></p>
+\<img align="right" src="./assets/boy-developer.gif" width="280" alt="Animated pixel boy developer typing at a laptop" />
 
-### A little more about me... <img src="https://raw.githubusercontent.com/ddroid/ddroid/main/Assets/1.gif" width="50" align="center" alt="Animated pixel ghost" />
+\<pre>   \_\_\_\_                            \_   \_  / \_\_\_|  \_\_ \_ \_ \_\_ \_\_\_   \_\_ \_ \_ \_\_| |\_| |\_\_  \\\_\_\_ \ / \_\` | '\_ \` \_ \ / \_\` | '\_\_| \_\_| '\_ \   \_\_\_) | (\_| | | | | | | (\_| | |  | |\_| | | |  |\_\_\_\_/ \\\_\_,\_|\_| |\_| |\_|\\\_\_,\_|\_|   \\\_\_|\_| |\_| \</pre>
+
+\<p>\<em>   Computer Science Engineering Student   \<img src="[https://raw.githubusercontent.com/ddroid/ddroid/main/Assets/9.gif](https://raw.githubusercontent.com/ddroid/ddroid/main/Assets/9.gif)" width="30" alt="Pixel turtle" />   \<br />   Developer | Tech Enthusiast   \<br />   Exploring software development, problem-solving and emerging technologies   \<img src="[https://raw.githubusercontent.com/ddroid/ddroid/main/Assets/8.gif](https://raw.githubusercontent.com/ddroid/ddroid/main/Assets/8.gif)" width="30" alt="Pixel cat" />   \<br />   Building projects and learning something new every day   \<img src="./assets/f1-car.gif" width="60" height="30" alt="Animated Formula 1 racing car" /> \</em>\</p>
+
+### A little more about me... \<img src="[https://raw.githubusercontent.com/ddroid/ddroid/main/Assets/1.gif](https://raw.githubusercontent.com/ddroid/ddroid/main/Assets/1.gif)" width="50" align="center" alt="Animated pixel ghost" />
 
 ```javascript
-const sathvik = {
-  name: "Sathvik M",
-  role: "App & Web Developer",
-  code: ["JavaScript", "TypeScript", "Python"],
-  frontend: ["React", "Next.js", "Tailwind CSS"],
-  backend: ["FastAPI", "PostgreSQL", "Supabase"],
-  focus: ["Useful apps", "Responsive websites"],
-  projects: ["RescueLoop AI", "F1 predictions"]
+const samarth = {
+  name: "Samarth Kumar M",
+  role: "Computer Science Engineering Student",
+  education: "B.E. Computer Science & Engineering",
+  interests: [
+    "Software Development",
+    "Problem Solving",
+    "Technology",
+    "Building Projects"
+  ],
+  currentlyLearning: [
+    "Programming",
+    "Data Structures & Algorithms",
+    "Web Development"
+  ],
+  hobbies: [
+    "Exploring New Technologies",
+    "Building Creative Projects"
+  ],
+  motto: "Learn. Build. Improve. Repeat."
 };
 ```
 
-<hr />
+---
 
-[Portfolio](https://legendsat18.vercel.app/) · [GitHub](https://github.com/Sathvik18M) · [LinkedIn](https://www.linkedin.com/in/sathvik-m18/) · [Gmail](mailto:sathvikm18@gmail.com) · [Repositories](https://github.com/Sathvik18M?tab=repositories) · [RescueLoop AI](https://github.com/Sathvik18M/RESCUELOOP-AI) · [F1 Predictions](https://github.com/Sathvik18M/F1_prediction-python)
+\<p align="center">   \<a href="[https://github.com/SaMaRtH-KM22](https://github.com/SaMaRtH-KM22)">GitHub\</a> ·   \<a href="[https://github.com/SaMaRtH-KM22?tab=repositories](https://github.com/SaMaRtH-KM22?tab=repositories)">Repositories\</a> \</p>
 
-<sub>Layout inspiration and small pixel GIFs: <a href="https://github.com/ddroid/ddroid">ddroid</a>.</sub>
+\<sub>Layout inspiration and pixel GIFs: \<a href="[https://github.com/ddroid/ddroid](https://github.com/ddroid/ddroid)">ddroid\</a>.\</sub>
